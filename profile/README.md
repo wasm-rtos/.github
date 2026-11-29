@@ -272,6 +272,14 @@ and questions: [Discussions](https://github.com/orgs/wasm-rtos/discussions).
 - [x] Shared libraries from a card: a directory of libraries, a new `.so`
   on the card with no new firmware
   ([wasm-rtos-dylink#2](https://github.com/wasm-rtos/wasm-rtos-dylink/pull/2))
+- [x] One model of ownership: every object is made in a store and goes
+  with it; a task is a store, held to its limit by the kernel's answer
+  before its memory or a table grows; a library's module is shared by its
+  processes and freed with the last
+  ([wasm-rtos-vm#51](https://github.com/wasm-rtos/wasm-rtos-vm/pull/51),
+  [wasm-rtos#91](https://github.com/wasm-rtos/wasm-rtos/pull/91),
+  [wasm-rtos-dylink#4](https://github.com/wasm-rtos/wasm-rtos-dylink/pull/4),
+  [wasm-rtos-tests#88](https://github.com/wasm-rtos/wasm-rtos-tests/pull/88))
 - [x] More from the MMU: zero frames never written, a compressed page store
   in RAM, sleeping tasks' frames written ahead in quiet time
   ([wasm-rtos-vm#40](https://github.com/wasm-rtos/wasm-rtos-vm/pull/40),
