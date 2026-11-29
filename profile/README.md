@@ -10,6 +10,11 @@ It is written from scratch: a kernel and its own interpreter, both small
 enough for chips with 128 KB of RAM (the interpreter alone fits an Arduino
 Uno), both in plain C with no platform code.
 
+**Start here:** [writing programs](https://github.com/wasm-rtos/wasm-rtos#programs),
+every call a program makes;
+[putting it on a board](https://github.com/wasm-rtos/wasm-rtos#on-a-board);
+[examples](https://github.com/wasm-rtos/wasm-rtos-examples).
+
 ## How it fits together
 
 <p align="center"><img src="images/architecture.svg" alt="Programs, the kernel, the interpreter and the board, and what passes between them" width="100%"></p>
