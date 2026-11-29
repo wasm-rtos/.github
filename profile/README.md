@@ -280,6 +280,12 @@ and questions: [Discussions](https://github.com/orgs/wasm-rtos/discussions).
   [wasm-rtos#91](https://github.com/wasm-rtos/wasm-rtos/pull/91),
   [wasm-rtos-dylink#4](https://github.com/wasm-rtos/wasm-rtos-dylink/pull/4),
   [wasm-rtos-tests#88](https://github.com/wasm-rtos/wasm-rtos-tests/pull/88))
+- [x] Less code, less memory: 4 bytes of RAM less for each function of
+  each process, one reader of LEB128 numbers instead of seven, one choice
+  of the task to wake, fewer wrappers; flash −389 bytes on an ESP32, −478
+  on a Black Pill, the same speed
+  ([wasm-rtos-vm#53](https://github.com/wasm-rtos/wasm-rtos-vm/pull/53),
+  [wasm-rtos#93](https://github.com/wasm-rtos/wasm-rtos/pull/93))
 - [x] More from the MMU: zero frames never written, a compressed page store
   in RAM, sleeping tasks' frames written ahead in quiet time
   ([wasm-rtos-vm#40](https://github.com/wasm-rtos/wasm-rtos-vm/pull/40),
